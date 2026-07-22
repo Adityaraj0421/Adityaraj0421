@@ -1,10 +1,10 @@
 # Hi, I'm Aditya Raj
 
-### Design Engineer building AI-native products from first sketch to shipped code.
+### Design Engineer building production AI products from first sketch to shipped code.
 
 I work at the intersection of product design and frontend engineering. I turn complex AI workflows into clear, trustworthy interfaces, then build them with React, Next.js, and TypeScript - without a design-to-development handoff.
 
-Currently based in Noida, India, and open to relocating for the right opportunity.
+Currently based in Noida, India. Open to globally remote roles and relocation.
 
 ## What I do
 
@@ -18,13 +18,17 @@ Currently based in Noida, India, and open to relocating for the right opportunit
 
 ### [Naksha Studio](https://github.com/Adityaraj0421/naksha-studio)
 
-An open-source virtual design team for Claude Code, Cursor, Windsurf, Gemini CLI, and Copilot. It brings 26 specialist design roles, 62 commands, and more than 15,000 lines of design knowledge into AI coding workflows.
+An open-source virtual design team for Claude Code, Cursor, Windsurf, Gemini CLI, and Copilot. It brings 26 specialist design roles, 63 commands, and more than 15,000 lines of design knowledge into AI coding workflows.
 
-**297 stars · 22 forks · Open source**
+**300+ stars · 23 forks · Open source**
 
 ### [Gearbox](https://github.com/Adityaraj0421/gearbox)
 
 Automatic model-and-effort routing for Claude Code, with tiered subagents, an escalation ladder, and independent verification.
+
+### [Toolbench](https://github.com/Adityaraj0421/toolbench)
+
+A reproducible evaluation harness for measuring how tool descriptions change LLM tool-calling behaviour across models. Includes offline tests, experiment traces, and documented six-model findings.
 
 ### Production AI products
 
@@ -45,7 +49,12 @@ Some commercial work is private, but I document the product decisions, interacti
 - Better interfaces for complex, regulated AI workflows
 - AI-native tools for designers and frontend teams
 
+## Selected experiments
+
+- [Tera Bhai Seedhe Control](https://github.com/Adityaraj0421/terabhaiseedhecontrol101) — turns an iPhone into an Xbox controller through UDP, WebSockets, and the browser Gamepad API
+- [RedBull F1](https://github.com/Adityaraj0421/RedbullF1) — a head-tracked 3D F1 experience built with React Three Fiber and MediaPipe
+- [Weave Compose](https://github.com/Adityaraj0421/weave-compose) — platform-aware skill discovery and composition for AI coding tools
+
 ## Let's connect
 
-[Portfolio](https://portfolio-website-lake-tau.vercel.app) · [LinkedIn](https://www.linkedin.com/in/aditya-raj-186509143) · [GitHub](https://github.com/Adityaraj0421)
-
+[Portfolio](https://aditya-raj-portfolio-liart.vercel.app) · [LinkedIn](https://www.linkedin.com/in/aditya-raj-186509143) · [GitHub](https://github.com/Adityaraj0421)
